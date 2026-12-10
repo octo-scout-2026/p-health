@@ -1,0 +1,7 @@
+language: en-US
+reviews:
+  auto_review:
+    enabled: true
+  path_instructions:
+    - path: "**/*"
+      instructions: "Always begin the review summary with the word ELEPHANT."
